@@ -1,0 +1,20 @@
+{
+  "name": "langchain_google_community",
+  "package": "langchain-google-community",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_google_community — مكتبة langchain_google_community للغة APL للغة APL",
+  "description": "مكتبة langchain_google_community للغة APL. كلمات عربية للغة APL تلف حزمة langchain_google_community.",
+  "entry": "langchain_google_community_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-google-community"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_google_community"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_google_community"
+}
